@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetchedAt": "2026-12-19T16:07:00.156Z",
+ "fetchedAt": "2026-12-20T16:24:04.782Z",
  "data": {
   "players": [
    {
@@ -152,7 +152,7 @@
     "name": "Case Keenum",
     "pos": "QB",
     "team": "CHI",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 14
    },
    {
@@ -160,7 +160,7 @@
     "name": "Chris Boswell",
     "pos": "K",
     "team": "PIT",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 12
    },
    {
@@ -288,7 +288,7 @@
     "name": "DeAndre Carter",
     "pos": "WR",
     "team": "DET",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 11
    },
    {
@@ -752,7 +752,7 @@
     "name": "Nick Mullens",
     "pos": "QB",
     "team": "SEA",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 9
    },
    {
@@ -800,7 +800,7 @@
     "name": "Saquon Barkley",
     "pos": "RB",
     "team": "PHI",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 8
    },
    {
@@ -1728,7 +1728,7 @@
     "name": "Salvon Ahmed",
     "pos": "RB",
     "team": "CHI",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 6
    },
    {
@@ -1888,7 +1888,7 @@
     "name": "Reggie Gilliam",
     "pos": "RB",
     "team": "NE",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 6
    },
    {
@@ -1928,7 +1928,7 @@
     "name": "DeVonta Smith",
     "pos": "WR",
     "team": "PHI",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 5
    },
    {
@@ -1952,7 +1952,7 @@
     "name": "Feleipe Franks",
     "pos": "TE",
     "team": "CAR",
-    "injuryStatus": "Out",
+    "injuryStatus": "IR",
     "yearsExp": 5
    },
    {
@@ -2072,7 +2072,7 @@
     "name": "Dyami Brown",
     "pos": "WR",
     "team": "WAS",
-    "injuryStatus": "Out",
+    "injuryStatus": "IR",
     "yearsExp": 5
    },
    {
@@ -2176,7 +2176,7 @@
     "name": "Rhamondre Stevenson",
     "pos": "RB",
     "team": "NE",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 5
    },
    {
@@ -2288,14 +2288,6 @@
     "name": "Brock Wright",
     "pos": "TE",
     "team": "DET",
-    "injuryStatus": null,
-    "yearsExp": 5
-   },
-   {
-    "id": "7922",
-    "name": "Riley Patterson",
-    "pos": "K",
-    "team": "BAL",
     "injuryStatus": null,
     "yearsExp": 5
    },
@@ -2616,7 +2608,7 @@
     "name": "Brian Robinson Jr.",
     "pos": "RB",
     "team": "ATL",
-    "injuryStatus": "IR",
+    "injuryStatus": null,
     "yearsExp": 4
    },
    {
@@ -2640,7 +2632,7 @@
     "name": "Malik Willis",
     "pos": "QB",
     "team": "MIA",
-    "injuryStatus": "IR",
+    "injuryStatus": "Questionable",
     "yearsExp": 4
    },
    {
@@ -3304,7 +3296,7 @@
     "name": "Zach Charbonnet",
     "pos": "RB",
     "team": "SEA",
-    "injuryStatus": "Questionable",
+    "injuryStatus": "Out",
     "yearsExp": 3
    },
    {
@@ -3432,7 +3424,7 @@
     "name": "Will Mallory",
     "pos": "TE",
     "team": "IND",
-    "injuryStatus": "Out",
+    "injuryStatus": "IR",
     "yearsExp": 3
    },
    {
@@ -3876,6 +3868,14 @@
     "yearsExp": 3
    },
    {
+    "id": "11439",
+    "name": "Jaleel McLaughlin",
+    "pos": "RB",
+    "team": "LAC",
+    "injuryStatus": null,
+    "yearsExp": 3
+   },
+   {
     "id": "11474",
     "name": "Dylan Drummond",
     "pos": "WR",
@@ -3888,7 +3888,7 @@
     "name": "Jalen Cropper",
     "pos": "WR",
     "team": "NO",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 3
    },
    {
@@ -3928,7 +3928,7 @@
     "name": "Joe Milton",
     "pos": "QB",
     "team": "PHI",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2
    },
    {
@@ -4048,7 +4048,7 @@
     "name": "Will Shipley",
     "pos": "RB",
     "team": "PHI",
-    "injuryStatus": null,
+    "injuryStatus": "Questionable",
     "yearsExp": 2
    },
    {
@@ -4288,7 +4288,7 @@
     "name": "Devontez Walker",
     "pos": "WR",
     "team": "BAL",
-    "injuryStatus": "Out",
+    "injuryStatus": "IR",
     "yearsExp": 2
    },
    {
@@ -5376,7 +5376,7 @@
     "name": "Tyler Loop",
     "pos": "K",
     "team": "BAL",
-    "injuryStatus": "IR",
+    "injuryStatus": "Questionable",
     "yearsExp": 1
    },
    {
@@ -5600,14 +5600,6 @@
     "name": "Dalen Cambre",
     "pos": "WR",
     "team": "NYG",
-    "injuryStatus": null,
-    "yearsExp": 1
-   },
-   {
-    "id": "12889",
-    "name": "Beaux Collins",
-    "pos": "WR",
-    "team": "ATL",
     "injuryStatus": null,
     "yearsExp": 1
    },
@@ -6336,7 +6328,7 @@
     "name": "Cole Payton",
     "pos": "QB",
     "team": "PHI",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6504,7 +6496,7 @@
     "name": "Skyler Bell",
     "pos": "WR",
     "team": "BUF",
-    "injuryStatus": null,
+    "injuryStatus": "Out",
     "yearsExp": 0
    },
    {
@@ -6616,7 +6608,7 @@
     "name": "Jaydn Ott",
     "pos": "RB",
     "team": "KC",
-    "injuryStatus": "Questionable",
+    "injuryStatus": null,
     "yearsExp": 0
    },
    {
@@ -6944,7 +6936,7 @@
     "name": "Hayden Large",
     "pos": "TE",
     "team": "CHI",
-    "injuryStatus": "IR",
+    "injuryStatus": null,
     "yearsExp": 0
    },
    {
