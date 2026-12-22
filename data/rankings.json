@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-21T20:29:26.132Z",
- "fetchedAt": "2026-12-21T20:29:25.806Z",
+ "builtAt": "2026-12-22T18:23:53.200Z",
+ "fetchedAt": "2026-12-22T18:23:52.816Z",
  "sources": [
   "fantasypros",
   "espn",
@@ -2544,7 +2544,7 @@
    "depth": 1,
    "bye": 6,
    "tier": 5,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 42,
@@ -2610,8 +2610,8 @@
    "name": "Hassan Haskins",
    "team": "CLE",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": 11,
    "tier": 15,
    "injuryStatus": null,
@@ -7144,7 +7144,7 @@
    "depth": null,
    "bye": 5,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 252
@@ -7281,7 +7281,7 @@
    "depth": 4,
    "bye": 8,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 263
@@ -7608,8 +7608,8 @@
    "name": "Daniel Jones",
    "team": "ATL",
    "pos": "QB",
-   "teamVerified": true,
-   "depth": 2,
+   "teamVerified": false,
+   "depth": null,
    "bye": 11,
    "tier": 9,
    "injuryStatus": null,
@@ -8711,10 +8711,10 @@
    "team": "BAL",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 5,
    "bye": 13,
    "tier": 11,
-   "injuryStatus": null,
+   "injuryStatus": "NA",
    "ranks": {
     "std": {
      "fantasypros": 206,
@@ -8783,7 +8783,7 @@
    "depth": 2,
    "bye": 10,
    "tier": 12,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 294
@@ -9447,7 +9447,7 @@
    "team": "BAL",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 3,
    "bye": 13,
    "tier": 12,
    "injuryStatus": null,
@@ -11129,6 +11129,37 @@
    "rankStdDev": null
   },
   {
+   "id": "riley patterson|K",
+   "name": "Riley Patterson",
+   "team": "WAS",
+   "pos": "K",
+   "teamVerified": true,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "espn": 309,
+     "sleeper": 400
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 355
+   },
+   "adp": {
+    "std": 241,
+    "ppr": 267
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null
+  },
+  {
    "id": "adam thielen|WR",
    "name": "Adam Thielen",
    "team": "PIT",
@@ -11324,8 +11355,8 @@
    "name": "Jashaun Corbin",
    "team": "DAL",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 2,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -11643,8 +11674,8 @@
    "name": "Deven Thompkins",
    "team": "LV",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -11830,8 +11861,8 @@
    "name": "Drake Dabney",
    "team": "GB",
    "pos": "TE",
-   "teamVerified": true,
-   "depth": 3,
+   "teamVerified": false,
+   "depth": null,
    "bye": 11,
    "tier": 15,
    "injuryStatus": null,
@@ -12411,7 +12442,7 @@
    "name": "Ben Sauls",
    "team": "NYG",
    "pos": "K",
-   "teamVerified": true,
+   "teamVerified": false,
    "depth": null,
    "bye": 8,
    "tier": 15,
@@ -12914,8 +12945,8 @@
    "name": "Cedrick Wilson Jr.",
    "team": "DET",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 8,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -13163,8 +13194,8 @@
    "name": "John FitzPatrick",
    "team": "KC",
    "pos": "TE",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -13347,8 +13378,8 @@
    "name": "Carter Bradley",
    "team": "JAC",
    "pos": "QB",
-   "teamVerified": true,
-   "depth": 3,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -13472,8 +13503,8 @@
    "name": "Sean McKeon",
    "team": "IND",
    "pos": "TE",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -13534,8 +13565,8 @@
    "name": "Zamir White",
    "team": "NO",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": 8,
    "tier": 15,
    "injuryStatus": null,
@@ -13569,7 +13600,7 @@
    "team": "GB",
    "pos": "TE",
    "teamVerified": true,
-   "depth": 4,
+   "depth": 3,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -14260,7 +14291,7 @@
    "team": "ARI",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 4,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -15275,8 +15306,8 @@
    "name": "Jabari Small",
    "team": "DET",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -15602,7 +15633,7 @@
    "team": "DAL",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 6,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -15865,11 +15896,11 @@
    "name": "Drew Stevens",
    "team": "WAS",
    "pos": "K",
-   "teamVerified": true,
+   "teamVerified": false,
    "depth": null,
    "bye": 7,
    "tier": 15,
-   "injuryStatus": "Out",
+   "injuryStatus": "IR",
    "ranks": {
     "std": {
      "fantasypros": 493
@@ -16221,7 +16252,7 @@
    "team": "LV",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 5,
    "bye": 13,
    "tier": 13,
    "injuryStatus": null,
@@ -17016,7 +17047,7 @@
    "name": "Michael Badgley",
    "team": "PIT",
    "pos": "K",
-   "teamVerified": true,
+   "teamVerified": false,
    "depth": null,
    "bye": null,
    "tier": null,
@@ -17119,7 +17150,7 @@
    "depth": 3,
    "bye": 7,
    "tier": 13,
-   "injuryStatus": null,
+   "injuryStatus": "Doubtful",
    "ranks": {
     "std": {
      "fantasypros": 350
@@ -18260,8 +18291,8 @@
    "name": "Jawhar Jordan",
    "team": "HOU",
    "pos": "RB",
-   "teamVerified": true,
-   "depth": 2,
+   "teamVerified": false,
+   "depth": null,
    "bye": 8,
    "tier": 14,
    "injuryStatus": null,
@@ -18631,11 +18662,11 @@
   },
   {
    "id": "phillip dorsett|WR",
-   "name": "Phillip Dorsett II",
+   "name": "Phillip Dorsett",
    "team": "ARI",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 4,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -19581,8 +19612,8 @@
    "name": "Erik Ezukanma",
    "team": "PHI",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 8,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -19834,7 +19865,7 @@
    "team": "ATL",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 2,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -20273,7 +20304,7 @@
    "depth": 3,
    "bye": 11,
    "tier": 12,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {
      "fantasypros": 301
@@ -20560,6 +20591,39 @@
    "rankStdDev": 36
   },
   {
+   "id": "darius slayton|WR",
+   "name": "Darius Slayton",
+   "team": "MIN",
+   "pos": "WR",
+   "teamVerified": true,
+   "depth": null,
+   "bye": 6,
+   "tier": 12,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {
+     "fantasypros": 299
+    },
+    "ppr": {
+     "fantasypros": 294,
+     "sleeper": 2548
+    }
+   },
+   "consensus": {
+    "std": 299,
+    "ppr": 1421
+   },
+   "adp": {
+    "std": 299,
+    "ppr": 1421
+   },
+   "posRank": {
+    "std": 105,
+    "ppr": 104
+   },
+   "rankStdDev": 32.49
+  },
+  {
    "id": "brandin cooks|WR",
    "name": "Brandin Cooks",
    "team": "SF",
@@ -20597,8 +20661,8 @@
    "name": "David Moore",
    "team": "CAR",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -21491,7 +21555,7 @@
    "team": "NO",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 8,
+   "depth": 7,
    "bye": 8,
    "tier": 13,
    "injuryStatus": "Out",
@@ -22038,7 +22102,7 @@
    "team": "ARI",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 2,
+   "depth": 1,
    "bye": 14,
    "tier": 13,
    "injuryStatus": null,
@@ -22371,7 +22435,7 @@
    "depth": null,
    "bye": 11,
    "tier": 15,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 454
@@ -22531,7 +22595,7 @@
    "team": "HOU",
    "pos": "RB",
    "teamVerified": true,
-   "depth": 3,
+   "depth": 2,
    "bye": 8,
    "tier": 12,
    "injuryStatus": null,
@@ -22821,7 +22885,7 @@
    "depth": 2,
    "bye": 8,
    "tier": 13,
-   "injuryStatus": null,
+   "injuryStatus": "Questionable",
    "ranks": {
     "std": {
      "fantasypros": 324
@@ -23214,7 +23278,7 @@
    "team": "LV",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 5,
+   "depth": 6,
    "bye": 13,
    "tier": 14,
    "injuryStatus": "Out",
@@ -23533,8 +23597,8 @@
    "name": "Lil'Jordan Humphrey",
    "team": "DEN",
    "pos": "WR",
-   "teamVerified": true,
-   "depth": 6,
+   "teamVerified": false,
+   "depth": null,
    "bye": 10,
    "tier": 15,
    "injuryStatus": "Out",
@@ -23699,7 +23763,7 @@
    "depth": 1,
    "bye": 9,
    "tier": 15,
-   "injuryStatus": "Questionable",
+   "injuryStatus": "Out",
    "ranks": {
     "std": {
      "fantasypros": 528
@@ -24405,8 +24469,8 @@
    "name": "Shawn Bowman",
    "team": "ARI",
    "pos": "TE",
-   "teamVerified": true,
-   "depth": 5,
+   "teamVerified": false,
+   "depth": null,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -25668,7 +25732,7 @@
    "team": "ARI",
    "pos": "QB",
    "teamVerified": true,
-   "depth": 1,
+   "depth": 2,
    "bye": null,
    "tier": null,
    "injuryStatus": "Out",
@@ -25971,7 +26035,7 @@
    "depth": 3,
    "bye": null,
    "tier": null,
-   "injuryStatus": null,
+   "injuryStatus": "Out",
    "ranks": {
     "std": {},
     "ppr": {
@@ -27472,7 +27536,7 @@
    "team": "ARI",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 7,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": "IR",
@@ -27827,6 +27891,36 @@
    "rankStdDev": null
   },
   {
+   "id": "cameron dorner|WR",
+   "name": "Cameron Dorner",
+   "team": "TEN",
+   "pos": "WR",
+   "teamVerified": false,
+   "depth": null,
+   "bye": null,
+   "tier": null,
+   "injuryStatus": null,
+   "ranks": {
+    "std": {},
+    "ppr": {
+     "sleeper": 2427
+    }
+   },
+   "consensus": {
+    "std": null,
+    "ppr": 2427
+   },
+   "adp": {
+    "std": null,
+    "ppr": 697.2
+   },
+   "posRank": {
+    "std": null,
+    "ppr": null
+   },
+   "rankStdDev": null
+  },
+  {
    "id": "garrett scantling|WR",
    "name": "Garrett Scantling",
    "team": "ATL",
@@ -27982,7 +28076,7 @@
    "team": "DAL",
    "pos": "WR",
    "teamVerified": true,
-   "depth": 6,
+   "depth": 5,
    "bye": null,
    "tier": null,
    "injuryStatus": null,
@@ -28735,7 +28829,7 @@
    "depth": 1,
    "bye": null,
    "tier": null,
-   "injuryStatus": "Questionable",
+   "injuryStatus": null,
    "ranks": {
     "std": {},
     "ppr": {
