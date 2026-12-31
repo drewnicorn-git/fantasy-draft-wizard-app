@@ -1,7 +1,7 @@
 {
  "season": 2026,
- "builtAt": "2026-12-30T23:31:24.546Z",
- "fetchedAt": "2026-12-30T23:31:24.546Z",
+ "builtAt": "2026-12-31T19:08:44.814Z",
+ "fetchedAt": "2026-12-31T19:08:44.814Z",
  "currentWeek": 16,
  "projectionWeek": 17,
  "players": {
@@ -2007,6 +2007,19 @@
    "posRankPpr": 21,
    "injuryStatus": "Questionable"
   },
+  "brenton strange|TE": {
+   "playerId": "brenton strange|TE",
+   "seasonPtsStd": 62.4,
+   "seasonPtsPpr": 107.4,
+   "prevWeekPtsStd": 4.5,
+   "prevWeekPtsPpr": 7.5,
+   "projPtsStd": 3.9,
+   "projPtsPpr": 6.7125,
+   "projIsFallback": true,
+   "posRankStd": 13,
+   "posRankPpr": 16,
+   "injuryStatus": null
+  },
   "dallas goedert|TE": {
    "playerId": "dallas goedert|TE",
    "seasonPtsStd": 51.599999999999994,
@@ -2031,19 +2044,6 @@
    "projIsFallback": true,
    "posRankStd": 36,
    "posRankPpr": 35,
-   "injuryStatus": null
-  },
-  "brenton strange|TE": {
-   "playerId": "brenton strange|TE",
-   "seasonPtsStd": 62.4,
-   "seasonPtsPpr": 107.4,
-   "prevWeekPtsStd": 4.5,
-   "prevWeekPtsPpr": 7.5,
-   "projPtsStd": 3.9,
-   "projPtsPpr": 6.7125,
-   "projIsFallback": true,
-   "posRankStd": 13,
-   "posRankPpr": 16,
    "injuryStatus": null
   },
   "NE|DST": {
@@ -2176,19 +2176,6 @@
    "posRankPpr": 9,
    "injuryStatus": null
   },
-  "dalton schultz|TE": {
-   "playerId": "dalton schultz|TE",
-   "seasonPtsStd": 60.40000000000001,
-   "seasonPtsPpr": 109.39999999999996,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 3.775000000000001,
-   "projPtsPpr": 6.837499999999998,
-   "projIsFallback": true,
-   "posRankStd": 24,
-   "posRankPpr": 20,
-   "injuryStatus": null
-  },
   "germie bernard|WR": {
    "playerId": "germie bernard|WR",
    "seasonPtsStd": 58.39999999999999,
@@ -2200,6 +2187,19 @@
    "projIsFallback": true,
    "posRankStd": 42,
    "posRankPpr": 46,
+   "injuryStatus": null
+  },
+  "dalton schultz|TE": {
+   "playerId": "dalton schultz|TE",
+   "seasonPtsStd": 60.40000000000001,
+   "seasonPtsPpr": 109.39999999999996,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 3.775000000000001,
+   "projPtsPpr": 6.837499999999998,
+   "projIsFallback": true,
+   "posRankStd": 24,
+   "posRankPpr": 20,
    "injuryStatus": null
   },
   "keaton mitchell|RB": {
@@ -2410,19 +2410,6 @@
    "posRankPpr": 30,
    "injuryStatus": null
   },
-  "caleb douglas|WR": {
-   "playerId": "caleb douglas|WR",
-   "seasonPtsStd": 93.6,
-   "seasonPtsPpr": 136.6,
-   "prevWeekPtsStd": 18,
-   "prevWeekPtsPpr": 26,
-   "projPtsStd": 5.85,
-   "projPtsPpr": 8.5375,
-   "projIsFallback": true,
-   "posRankStd": 4,
-   "posRankPpr": 4,
-   "injuryStatus": null
-  },
   "isaac teslaa|WR": {
    "playerId": "isaac teslaa|WR",
    "seasonPtsStd": 39.3,
@@ -2447,6 +2434,19 @@
    "projIsFallback": true,
    "posRankStd": null,
    "posRankPpr": null,
+   "injuryStatus": null
+  },
+  "caleb douglas|WR": {
+   "playerId": "caleb douglas|WR",
+   "seasonPtsStd": 93.6,
+   "seasonPtsPpr": 136.6,
+   "prevWeekPtsStd": 18,
+   "prevWeekPtsPpr": 26,
+   "projPtsStd": 5.85,
+   "projPtsPpr": 8.5375,
+   "projIsFallback": true,
+   "posRankStd": 4,
+   "posRankPpr": 4,
    "injuryStatus": null
   },
   "jakobi lane|WR": {
@@ -2787,19 +2787,6 @@
    "posRankPpr": null,
    "injuryStatus": null
   },
-  "pat bryant|WR": {
-   "playerId": "pat bryant|WR",
-   "seasonPtsStd": 110.80000000000001,
-   "seasonPtsPpr": 159.8,
-   "prevWeekPtsStd": 17.1,
-   "prevWeekPtsPpr": 27.1,
-   "projPtsStd": 6.925000000000001,
-   "projPtsPpr": 9.9875,
-   "projIsFallback": true,
-   "posRankStd": 5,
-   "posRankPpr": 3,
-   "injuryStatus": null
-  },
   "jaylin noel|WR": {
    "playerId": "jaylin noel|WR",
    "seasonPtsStd": 47.7,
@@ -2812,6 +2799,19 @@
    "posRankStd": 91,
    "posRankPpr": 83,
    "injuryStatus": "IR"
+  },
+  "pat bryant|WR": {
+   "playerId": "pat bryant|WR",
+   "seasonPtsStd": 110.80000000000001,
+   "seasonPtsPpr": 159.8,
+   "prevWeekPtsStd": 17.1,
+   "prevWeekPtsPpr": 27.1,
+   "projPtsStd": 6.925000000000001,
+   "projPtsPpr": 9.9875,
+   "projIsFallback": true,
+   "posRankStd": 5,
+   "posRankPpr": 3,
+   "injuryStatus": null
   },
   "GB|DST": {
    "playerId": "GB|DST",
@@ -2904,19 +2904,6 @@
    "posRankPpr": 87,
    "injuryStatus": null
   },
-  "demond claiborne|RB": {
-   "playerId": "demond claiborne|RB",
-   "seasonPtsStd": 2.1,
-   "seasonPtsPpr": 4.1,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 20.8,
-   "projPtsPpr": 24.8,
-   "projIsFallback": false,
-   "posRankStd": 70,
-   "posRankPpr": 64,
-   "injuryStatus": "IR"
-  },
   "ryan flournoy|WR": {
    "playerId": "ryan flournoy|WR",
    "seasonPtsStd": 72.49999999999999,
@@ -2929,6 +2916,19 @@
    "posRankStd": 59,
    "posRankPpr": 51,
    "injuryStatus": null
+  },
+  "demond claiborne|RB": {
+   "playerId": "demond claiborne|RB",
+   "seasonPtsStd": 2.1,
+   "seasonPtsPpr": 4.1,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 20.8,
+   "projPtsPpr": 24.8,
+   "projIsFallback": false,
+   "posRankStd": 70,
+   "posRankPpr": 64,
+   "injuryStatus": "IR"
   },
   "cj williams|WR": {
    "playerId": "cj williams|WR",
@@ -3125,19 +3125,6 @@
    "posRankPpr": 35,
    "injuryStatus": null
   },
-  "greg dulcich|TE": {
-   "playerId": "greg dulcich|TE",
-   "seasonPtsStd": 49.2,
-   "seasonPtsPpr": 92.2,
-   "prevWeekPtsStd": 0.6,
-   "prevWeekPtsPpr": 1.6,
-   "projPtsStd": 3.075,
-   "projPtsPpr": 5.7625,
-   "projIsFallback": true,
-   "posRankStd": 45,
-   "posRankPpr": 45,
-   "injuryStatus": null
-  },
   "gunnar helm|TE": {
    "playerId": "gunnar helm|TE",
    "seasonPtsStd": 44.800000000000004,
@@ -3177,6 +3164,19 @@
    "posRankPpr": null,
    "injuryStatus": null
   },
+  "rashod bateman|WR": {
+   "playerId": "rashod bateman|WR",
+   "seasonPtsStd": 52.30000000000001,
+   "seasonPtsPpr": 77.3,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 3.2687500000000007,
+   "projPtsPpr": 4.83125,
+   "projIsFallback": true,
+   "posRankStd": 12,
+   "posRankPpr": 20,
+   "injuryStatus": "NA"
+  },
   "eli stowers|TE": {
    "playerId": "eli stowers|TE",
    "seasonPtsStd": 10.8,
@@ -3190,18 +3190,18 @@
    "posRankPpr": 23,
    "injuryStatus": null
   },
-  "rashod bateman|WR": {
-   "playerId": "rashod bateman|WR",
-   "seasonPtsStd": 52.30000000000001,
-   "seasonPtsPpr": 77.3,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 3.2687500000000007,
-   "projPtsPpr": 4.83125,
+  "greg dulcich|TE": {
+   "playerId": "greg dulcich|TE",
+   "seasonPtsStd": 49.2,
+   "seasonPtsPpr": 92.2,
+   "prevWeekPtsStd": 0.6,
+   "prevWeekPtsPpr": 1.6,
+   "projPtsStd": 3.075,
+   "projPtsPpr": 5.7625,
    "projIsFallback": true,
-   "posRankStd": 12,
-   "posRankPpr": 20,
-   "injuryStatus": "NA"
+   "posRankStd": 45,
+   "posRankPpr": 45,
+   "injuryStatus": null
   },
   "will reichard|K": {
    "playerId": "will reichard|K",
@@ -3294,19 +3294,6 @@
    "posRankPpr": 34,
    "injuryStatus": null
   },
-  "IND|DST": {
-   "playerId": "IND|DST",
-   "seasonPtsStd": 78,
-   "seasonPtsPpr": 78,
-   "prevWeekPtsStd": -3,
-   "prevWeekPtsPpr": -3,
-   "projPtsStd": 4.875,
-   "projPtsPpr": 4.875,
-   "projIsFallback": true,
-   "posRankStd": null,
-   "posRankPpr": null,
-   "injuryStatus": null
-  },
   "pat freiermuth|TE": {
    "playerId": "pat freiermuth|TE",
    "seasonPtsStd": 86,
@@ -3319,6 +3306,19 @@
    "posRankStd": 22,
    "posRankPpr": 19,
    "injuryStatus": "Questionable"
+  },
+  "IND|DST": {
+   "playerId": "IND|DST",
+   "seasonPtsStd": 78,
+   "seasonPtsPpr": 78,
+   "prevWeekPtsStd": -3,
+   "prevWeekPtsPpr": -3,
+   "projPtsStd": 4.875,
+   "projPtsPpr": 4.875,
+   "projIsFallback": true,
+   "posRankStd": null,
+   "posRankPpr": null,
+   "injuryStatus": null
   },
   "michael penix|QB": {
    "playerId": "michael penix|QB",
@@ -3359,17 +3359,17 @@
    "posRankPpr": 10,
    "injuryStatus": null
   },
-  "devaughn vele|WR": {
-   "playerId": "devaughn vele|WR",
-   "seasonPtsStd": 85.89999999999999,
-   "seasonPtsPpr": 140.89999999999998,
-   "prevWeekPtsStd": 1.6,
-   "prevWeekPtsPpr": 3.6,
-   "projPtsStd": 5.3687499999999995,
-   "projPtsPpr": 8.806249999999999,
+  "keon coleman|WR": {
+   "playerId": "keon coleman|WR",
+   "seasonPtsStd": 62.20000000000002,
+   "seasonPtsPpr": 93.20000000000002,
+   "prevWeekPtsStd": 1.2,
+   "prevWeekPtsPpr": 2.2,
+   "projPtsStd": 3.887500000000001,
+   "projPtsPpr": 5.825000000000001,
    "projIsFallback": true,
-   "posRankStd": 72,
-   "posRankPpr": 69,
+   "posRankStd": 79,
+   "posRankPpr": 83,
    "injuryStatus": null
   },
   "DAL|DST": {
@@ -3385,17 +3385,17 @@
    "posRankPpr": null,
    "injuryStatus": null
   },
-  "keon coleman|WR": {
-   "playerId": "keon coleman|WR",
-   "seasonPtsStd": 62.20000000000002,
-   "seasonPtsPpr": 93.20000000000002,
-   "prevWeekPtsStd": 1.2,
-   "prevWeekPtsPpr": 2.2,
-   "projPtsStd": 3.887500000000001,
-   "projPtsPpr": 5.825000000000001,
+  "devaughn vele|WR": {
+   "playerId": "devaughn vele|WR",
+   "seasonPtsStd": 85.89999999999999,
+   "seasonPtsPpr": 140.89999999999998,
+   "prevWeekPtsStd": 1.6,
+   "prevWeekPtsPpr": 3.6,
+   "projPtsStd": 5.3687499999999995,
+   "projPtsPpr": 8.806249999999999,
    "projIsFallback": true,
-   "posRankStd": 79,
-   "posRankPpr": 83,
+   "posRankStd": 72,
+   "posRankPpr": 69,
    "injuryStatus": null
   },
   "sean tucker|RB": {
@@ -3502,19 +3502,6 @@
    "posRankPpr": null,
    "injuryStatus": null
   },
-  "ty simpson|QB": {
-   "playerId": "ty simpson|QB",
-   "seasonPtsStd": 0,
-   "seasonPtsPpr": 0,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 13.62,
-   "projPtsPpr": 13.62,
-   "projIsFallback": false,
-   "posRankStd": null,
-   "posRankPpr": null,
-   "injuryStatus": null
-  },
   "theo johnson|TE": {
    "playerId": "theo johnson|TE",
    "seasonPtsStd": 13.8,
@@ -3526,6 +3513,19 @@
    "projIsFallback": true,
    "posRankStd": 35,
    "posRankPpr": 39,
+   "injuryStatus": null
+  },
+  "ty simpson|QB": {
+   "playerId": "ty simpson|QB",
+   "seasonPtsStd": 0,
+   "seasonPtsPpr": 0,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 13.62,
+   "projPtsPpr": 13.62,
+   "projIsFallback": false,
+   "posRankStd": null,
+   "posRankPpr": null,
    "injuryStatus": null
   },
   "kendre miller|RB": {
@@ -3619,19 +3619,6 @@
    "posRankPpr": 11,
    "injuryStatus": null
   },
-  "jaylen wright|RB": {
-   "playerId": "jaylen wright|RB",
-   "seasonPtsStd": 23.7,
-   "seasonPtsPpr": 31.7,
-   "prevWeekPtsStd": 1.3,
-   "prevWeekPtsPpr": 1.3,
-   "projPtsStd": 38.1,
-   "projPtsPpr": 44.1,
-   "projIsFallback": false,
-   "posRankStd": 63,
-   "posRankPpr": 67,
-   "injuryStatus": null
-  },
   "elic ayomanor|WR": {
    "playerId": "elic ayomanor|WR",
    "seasonPtsStd": 76,
@@ -3643,6 +3630,19 @@
    "projIsFallback": true,
    "posRankStd": 51,
    "posRankPpr": 52,
+   "injuryStatus": null
+  },
+  "jaylen wright|RB": {
+   "playerId": "jaylen wright|RB",
+   "seasonPtsStd": 23.7,
+   "seasonPtsPpr": 31.7,
+   "prevWeekPtsStd": 1.3,
+   "prevWeekPtsPpr": 1.3,
+   "projPtsStd": 38.1,
+   "projPtsPpr": 44.1,
+   "projIsFallback": false,
+   "posRankStd": 63,
+   "posRankPpr": 67,
    "injuryStatus": null
   },
   "jacoby brissett|QB": {
@@ -3695,7 +3695,7 @@
    "projIsFallback": true,
    "posRankStd": 18,
    "posRankPpr": 20,
-   "injuryStatus": "Questionable"
+   "injuryStatus": null
   },
   "mason taylor|TE": {
    "playerId": "mason taylor|TE",
@@ -3734,7 +3734,7 @@
    "projIsFallback": true,
    "posRankStd": 17,
    "posRankPpr": 16,
-   "injuryStatus": null
+   "injuryStatus": "Questionable"
   },
   "NO|DST": {
    "playerId": "NO|DST",
@@ -3929,7 +3929,7 @@
    "projIsFallback": false,
    "posRankStd": null,
    "posRankPpr": null,
-   "injuryStatus": null
+   "injuryStatus": "Out"
   },
   "CIN|DST": {
    "playerId": "CIN|DST",
@@ -4085,6 +4085,19 @@
    "projIsFallback": true,
    "posRankStd": 34,
    "posRankPpr": 37,
+   "injuryStatus": null
+  },
+  "carlos washington|RB": {
+   "playerId": "carlos washington|RB",
+   "seasonPtsStd": 1.5,
+   "seasonPtsPpr": 3.5,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 0.09375,
+   "projPtsPpr": 0.21875,
+   "projIsFallback": true,
+   "posRankStd": 65,
+   "posRankPpr": 61,
    "injuryStatus": null
   },
   "NYJ|DST": {
@@ -5322,19 +5335,6 @@
    "posRankPpr": 10,
    "injuryStatus": "IR"
   },
-  "jacob saylors|RB": {
-   "playerId": "jacob saylors|RB",
-   "seasonPtsStd": 2,
-   "seasonPtsPpr": 2.9999999999999996,
-   "prevWeekPtsStd": 0.3,
-   "prevWeekPtsPpr": 0.3,
-   "projPtsStd": 21.5,
-   "projPtsPpr": 25.5,
-   "projIsFallback": false,
-   "posRankStd": 79,
-   "posRankPpr": 81,
-   "injuryStatus": null
-  },
   "beaux collins|WR": {
    "playerId": "beaux collins|WR",
    "seasonPtsStd": 0.6,
@@ -5346,6 +5346,19 @@
    "projIsFallback": true,
    "posRankStd": 96,
    "posRankPpr": 94,
+   "injuryStatus": null
+  },
+  "jacob saylors|RB": {
+   "playerId": "jacob saylors|RB",
+   "seasonPtsStd": 2,
+   "seasonPtsPpr": 2.9999999999999996,
+   "prevWeekPtsStd": 0.3,
+   "prevWeekPtsPpr": 0.3,
+   "projPtsStd": 21.5,
+   "projPtsPpr": 25.5,
+   "projIsFallback": false,
+   "posRankStd": 79,
+   "posRankPpr": 81,
    "injuryStatus": null
   },
   "kevin coleman|WR": {
@@ -5801,7 +5814,7 @@
    "projIsFallback": false,
    "posRankStd": 29,
    "posRankPpr": 33,
-   "injuryStatus": "Questionable"
+   "injuryStatus": "Out"
   },
   "dillon gabriel|QB": {
    "playerId": "dillon gabriel|QB",
@@ -6830,19 +6843,6 @@
    "posRankPpr": 105,
    "injuryStatus": null
   },
-  "michael mayer|TE": {
-   "playerId": "michael mayer|TE",
-   "seasonPtsStd": 62.8,
-   "seasonPtsPpr": 114.8,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 3.925,
-   "projPtsPpr": 7.175,
-   "projIsFallback": true,
-   "posRankStd": 37,
-   "posRankPpr": 35,
-   "injuryStatus": "IR"
-  },
   "van jefferson|WR": {
    "playerId": "van jefferson|WR",
    "seasonPtsStd": 14.9,
@@ -6855,6 +6855,19 @@
    "posRankStd": 100,
    "posRankPpr": 102,
    "injuryStatus": null
+  },
+  "michael mayer|TE": {
+   "playerId": "michael mayer|TE",
+   "seasonPtsStd": 62.8,
+   "seasonPtsPpr": 114.8,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 3.925,
+   "projPtsPpr": 7.175,
+   "projIsFallback": true,
+   "posRankStd": 37,
+   "posRankPpr": 35,
+   "injuryStatus": "IR"
   },
   "darnell washington|TE": {
    "playerId": "darnell washington|TE",
@@ -7272,19 +7285,6 @@
    "posRankPpr": 5,
    "injuryStatus": null
   },
-  "tyler badie|RB": {
-   "playerId": "tyler badie|RB",
-   "seasonPtsStd": 14.399999999999999,
-   "seasonPtsPpr": 20.400000000000002,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 4.4,
-   "projPtsPpr": 8.4,
-   "projIsFallback": false,
-   "posRankStd": 43,
-   "posRankPpr": 49,
-   "injuryStatus": null
-  },
   "kirk cousins|QB": {
    "playerId": "kirk cousins|QB",
    "seasonPtsStd": 279.66,
@@ -7296,6 +7296,19 @@
    "projIsFallback": false,
    "posRankStd": 13,
    "posRankPpr": 13,
+   "injuryStatus": null
+  },
+  "tyler badie|RB": {
+   "playerId": "tyler badie|RB",
+   "seasonPtsStd": 14.399999999999999,
+   "seasonPtsPpr": 20.400000000000002,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 4.4,
+   "projPtsPpr": 8.4,
+   "projIsFallback": false,
+   "posRankStd": 43,
+   "posRankPpr": 49,
    "injuryStatus": null
   },
   "travis homer|RB": {
@@ -7311,19 +7324,6 @@
    "posRankPpr": 80,
    "injuryStatus": "IR"
   },
-  "oscar delp|TE": {
-   "playerId": "oscar delp|TE",
-   "seasonPtsStd": 5.8,
-   "seasonPtsPpr": 12.8,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 22.4,
-   "projPtsPpr": 39.4,
-   "projIsFallback": false,
-   "posRankStd": 44,
-   "posRankPpr": 45,
-   "injuryStatus": null
-  },
   "isaiah davis|RB": {
    "playerId": "isaiah davis|RB",
    "seasonPtsStd": 11.2,
@@ -7335,6 +7335,19 @@
    "projIsFallback": true,
    "posRankStd": 56,
    "posRankPpr": 59,
+   "injuryStatus": null
+  },
+  "oscar delp|TE": {
+   "playerId": "oscar delp|TE",
+   "seasonPtsStd": 5.8,
+   "seasonPtsPpr": 12.8,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 22.4,
+   "projPtsPpr": 39.4,
+   "projIsFallback": false,
+   "posRankStd": 44,
+   "posRankPpr": 45,
    "injuryStatus": null
   },
   "dj giddens|RB": {
@@ -7415,19 +7428,6 @@
    "posRankPpr": 32,
    "injuryStatus": null
   },
-  "jonnu smith|TE": {
-   "playerId": "jonnu smith|TE",
-   "seasonPtsStd": 14.200000000000001,
-   "seasonPtsPpr": 27.2,
-   "prevWeekPtsStd": 3.5,
-   "prevWeekPtsPpr": 8.5,
-   "projPtsStd": 20.9,
-   "projPtsPpr": 35.9,
-   "projIsFallback": false,
-   "posRankStd": 20,
-   "posRankPpr": 14,
-   "injuryStatus": null
-  },
   "ashton dulin|WR": {
    "playerId": "ashton dulin|WR",
    "seasonPtsStd": 27.5,
@@ -7439,6 +7439,19 @@
    "projIsFallback": false,
    "posRankStd": 57,
    "posRankPpr": 61,
+   "injuryStatus": null
+  },
+  "jonnu smith|TE": {
+   "playerId": "jonnu smith|TE",
+   "seasonPtsStd": 14.200000000000001,
+   "seasonPtsPpr": 27.2,
+   "prevWeekPtsStd": 3.5,
+   "prevWeekPtsPpr": 8.5,
+   "projPtsStd": 20.9,
+   "projPtsPpr": 35.9,
+   "projIsFallback": false,
+   "posRankStd": 20,
+   "posRankPpr": 14,
    "injuryStatus": null
   },
   "nick westbrook ikhine|WR": {
@@ -7558,6 +7571,19 @@
    "posRankPpr": 36,
    "injuryStatus": null
   },
+  "austin ekeler|RB": {
+   "playerId": "austin ekeler|RB",
+   "seasonPtsStd": 45.6,
+   "seasonPtsPpr": 63.60000000000001,
+   "prevWeekPtsStd": 2.5,
+   "prevWeekPtsPpr": 3.5,
+   "projPtsStd": 6.3,
+   "projPtsPpr": 9.3,
+   "projIsFallback": false,
+   "posRankStd": 54,
+   "posRankPpr": 56,
+   "injuryStatus": null
+  },
   "barion brown|WR": {
    "playerId": "barion brown|WR",
    "seasonPtsStd": 9.399999999999999,
@@ -7584,17 +7610,17 @@
    "posRankPpr": 39,
    "injuryStatus": null
   },
-  "austin ekeler|RB": {
-   "playerId": "austin ekeler|RB",
-   "seasonPtsStd": 45.6,
-   "seasonPtsPpr": 63.60000000000001,
-   "prevWeekPtsStd": 2.5,
-   "prevWeekPtsPpr": 3.5,
-   "projPtsStd": 6.3,
-   "projPtsPpr": 9.3,
+  "konata mumpfield|WR": {
+   "playerId": "konata mumpfield|WR",
+   "seasonPtsStd": 63.39999999999999,
+   "seasonPtsPpr": 101.39999999999999,
+   "prevWeekPtsStd": 7.3,
+   "prevWeekPtsPpr": 13.3,
+   "projPtsStd": 25.7,
+   "projPtsPpr": 41.7,
    "projIsFallback": false,
-   "posRankStd": 54,
-   "posRankPpr": 56,
+   "posRankStd": 33,
+   "posRankPpr": 27,
    "injuryStatus": null
   },
   "jeremy mcnichols|RB": {
@@ -7634,19 +7660,6 @@
    "projIsFallback": false,
    "posRankStd": 33,
    "posRankPpr": 40,
-   "injuryStatus": null
-  },
-  "konata mumpfield|WR": {
-   "playerId": "konata mumpfield|WR",
-   "seasonPtsStd": 63.39999999999999,
-   "seasonPtsPpr": 101.39999999999999,
-   "prevWeekPtsStd": 7.3,
-   "prevWeekPtsPpr": 13.3,
-   "projPtsStd": 25.7,
-   "projPtsPpr": 41.7,
-   "projIsFallback": false,
-   "posRankStd": 33,
-   "posRankPpr": 27,
    "injuryStatus": null
   },
   "jaleel mclaughlin|RB": {
@@ -7701,19 +7714,6 @@
    "posRankPpr": 95,
    "injuryStatus": "IR"
   },
-  "greg dortch|WR": {
-   "playerId": "greg dortch|WR",
-   "seasonPtsStd": -1.3,
-   "seasonPtsPpr": -1.3,
-   "prevWeekPtsStd": -2,
-   "prevWeekPtsPpr": -2,
-   "projPtsStd": 27.1,
-   "projPtsPpr": 48.1,
-   "projIsFallback": false,
-   "posRankStd": 114,
-   "posRankPpr": 114,
-   "injuryStatus": null
-  },
   "luke mccaffrey|WR": {
    "playerId": "luke mccaffrey|WR",
    "seasonPtsStd": 0.6,
@@ -7726,6 +7726,19 @@
    "posRankStd": 97,
    "posRankPpr": 97,
    "injuryStatus": "IR"
+  },
+  "greg dortch|WR": {
+   "playerId": "greg dortch|WR",
+   "seasonPtsStd": -1.3,
+   "seasonPtsPpr": -1.3,
+   "prevWeekPtsStd": -2,
+   "prevWeekPtsPpr": -2,
+   "projPtsStd": 27.1,
+   "projPtsPpr": 48.1,
+   "projIsFallback": false,
+   "posRankStd": 114,
+   "posRankPpr": 114,
+   "injuryStatus": null
   },
   "raheim sanders|RB": {
    "playerId": "raheim sanders|RB",
@@ -8156,19 +8169,6 @@
    "posRankPpr": 109,
    "injuryStatus": null
   },
-  "brandon johnson|WR": {
-   "playerId": "brandon johnson|WR",
-   "seasonPtsStd": 0.9,
-   "seasonPtsPpr": 1.9,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 0.05625,
-   "projPtsPpr": 0.11875,
-   "projIsFallback": true,
-   "posRankStd": 77,
-   "posRankPpr": 77,
-   "injuryStatus": null
-  },
   "joe milton|QB": {
    "playerId": "joe milton|QB",
    "seasonPtsStd": 88.79999999999998,
@@ -8468,19 +8468,6 @@
    "posRankPpr": 27,
    "injuryStatus": null
   },
-  "trebor pena|WR": {
-   "playerId": "trebor pena|WR",
-   "seasonPtsStd": 0,
-   "seasonPtsPpr": 0,
-   "prevWeekPtsStd": null,
-   "prevWeekPtsPpr": null,
-   "projPtsStd": 3.6,
-   "projPtsPpr": 6.6,
-   "projIsFallback": false,
-   "posRankStd": null,
-   "posRankPpr": null,
-   "injuryStatus": null
-  },
   "kolbe katsis|WR": {
    "playerId": "kolbe katsis|WR",
    "seasonPtsStd": 0,
@@ -8597,6 +8584,19 @@
    "posRankStd": null,
    "posRankPpr": null,
    "injuryStatus": "IR"
+  },
+  "jacob de jesus|WR": {
+   "playerId": "jacob de jesus|WR",
+   "seasonPtsStd": 0,
+   "seasonPtsPpr": 0,
+   "prevWeekPtsStd": null,
+   "prevWeekPtsPpr": null,
+   "projPtsStd": 0,
+   "projPtsPpr": 0,
+   "projIsFallback": true,
+   "posRankStd": null,
+   "posRankPpr": null,
+   "injuryStatus": null
   },
   "hunter long|TE": {
    "playerId": "hunter long|TE",
